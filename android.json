@@ -1,0 +1,23 @@
+{
+  "versionName": "2.2.2",
+  "versionCode": 222,
+  "notes": "mVPN for Android 2.2.2. Based on Bridge by m4hdisa: https://github.com/m4hdisa/Bridge-Android. What changed: docs/MVPN-2.2.2.md",
+  "assets": {
+    "arm64-v8a": "https://github.com/ucloude16-boop/mvpn-releases/releases/download/android-v2.2.2/mvpn-2.2.2-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/ucloude16-boop/mvpn-releases/releases/download/android-v2.2.2/mvpn-2.2.2-armeabi-v7a.apk",
+    "universal": "https://github.com/ucloude16-boop/mvpn-releases/releases/download/android-v2.2.2/mvpn-2.2.2-universal.apk",
+    "x86_64": "https://github.com/ucloude16-boop/mvpn-releases/releases/download/android-v2.2.2/mvpn-2.2.2-x86_64.apk"
+  },
+  "sha256": {
+    "arm64-v8a": "e93e35e57fdd5766bce45ee9efa277f7b57b1d4ccadcf589dfecf065970ab72f",
+    "armeabi-v7a": "9aa1e0e9df1061d28728bf50b6e835e160c2dd94142c37e0a1b0ddfdc4f7ed01",
+    "universal": "b30fa7c0caa20eb7f43e07e0dc9dcf659b36c271726ef2da2b5ef6ff3a4442d6",
+    "x86_64": "324bcbe89ad5a12975eb5404c286ff00c48319f63496a56239fc21c3bb323d44"
+  },
+  "size": {
+    "arm64-v8a": 119803719,
+    "armeabi-v7a": 120471651,
+    "universal": 337907081,
+    "x86_64": 127895215
+  }
+}

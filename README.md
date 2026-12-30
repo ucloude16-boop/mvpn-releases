@@ -1,2 +1,7 @@
-# mvpn-releases
-mVPN Android &amp; Windows releases (in-app updates)
+# mVPN releases
+
+Android 2.2.2: https://github.com/ucloude16-boop/mvpn-releases/releases/tag/android-v2.2.2
+
+Windows 1.4.2: https://github.com/ucloude16-boop/mvpn-releases/releases/tag/windows-v1.4.2
+
+android.json / windows.json are read by the apps to find updates.
